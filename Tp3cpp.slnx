@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Tp3cpp/Tp3cpp.vcxproj" Id="e9a05393-c96e-4866-a904-ab116fa9b2a4" />
+</Solution>
